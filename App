@@ -1,0 +1,6 @@
+package ru.yandex.calculator
+
+public class Calsulator {
+	public static void main(String[] args) {
+	}
+}
